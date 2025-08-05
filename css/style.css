@@ -1,0 +1,236 @@
+.fondo{
+    background-color:rgb(128, 102, 69);
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+header h1 {
+    background-image: url(../img/logo.png);
+    width: 60px;
+    height: 60px;
+    display: inline-block;
+    text-indent: -999px;
+    overflow: hidden;
+    margin-bottom: 0px;
+    padding: center;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:rgb(128, 102, 69); 
+  padding: 10px 30px;
+}
+
+.logo {
+  width: 50px;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  color: #e6d3b3;
+}
+
+.img-intro {
+  height: 350px;
+  background-image: url('../img/introduccion.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.fondo1{
+     background-color: white;
+}
+.seccion-color {
+  background-color: rgb(128, 102, 69);
+    color: white; 
+}
+.img-produccion {
+  height: 350px;
+  background-image: url('../img/produccion.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.seccion-productos {
+  background-color: rgba(255, 255, 255, 0.885);
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  color: #7f623d;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #444;
+}
+
+.btn-outline-dark {
+  border-color: #7f623d;
+  color: #7f623d;
+}
+
+.btn-outline-dark:hover {
+  background-color: #7f623d;
+  color: #fff;
+}
+
+.fondo-producto{
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 10px 30px;
+}
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2); 
+}
+
+.fondo-opinion{
+    background-color: #7f623d;
+    justify-content: space-between;
+  padding: 10px 30px;
+}
+.color{
+    color: white;
+}
+
+@media (max-width: 576px) {
+  .fondo-producto {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+  }
+
+  .fondo-producto h2 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+}
+.contacto-seccion {
+  background-color: #fff;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.contacto-seccion h2 {
+  color: #7f623d;
+  font-weight: bold;
+}
+
+.contacto-seccion .form-label {
+  color: #7f623d;
+  font-weight: 500;
+}
+
+.contacto-seccion .form-control {
+  border-radius: 6px;
+  border-color: #c9b7a4;
+  box-shadow: none;
+}
+
+.contacto-seccion .form-control:focus {
+  border-color: #7f623d;
+  box-shadow: 0 0 0 0.2rem rgba(127, 98, 61, 0.15);
+}
+
+.contacto-seccion .btn-outline-dark {
+  border-color: #7f623d;
+  color: #7f623d;
+}
+
+.contacto-seccion .btn-outline-dark:hover {
+  background-color: #7f623d;
+  color: #fff;
+}
+
+.footer-esplendor {
+  background-color: rgb(128, 102, 69);
+  color: white;
+}
+
+.footer-esplendor a:hover {
+  color: #e6d3b3;
+}
+h2{
+  color:#7f623d ;
+}
+.titulo-color{
+     color: white;
+
+}
+.perfil-img {
+  object-fit: cover;
+  border-radius: 20%;
+  border: 3px solid #7f623d;
+  box-shadow: 0 2px 8px rgba(127, 98, 61, 0.4);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.modal-title, 
+.perfil-img + p.fw-bold {
+  color: #7f623d; 
+}
+
+.modal-fondo p:not(.fw-bold) { 
+    color: #7f623d;
+}
+
+.fondo-logo {
+    background-image: url(../img/logo.png);
+    background-repeat: no-repeat;  
+    background-position: right center;    
+    background-size: auto;                 
+    overflow: hidden;
+    margin-bottom: 0;
+    padding: center;
+}
+.navbar-nav .nav-link {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #dbbc87;   
+  transform: scale(1.05); 
+  text-decoration: underline;
+}
+.color-icono {
+  color:  #7f623d;
+}
+.rounded-circle{
+  border: 3px solid #7f623d;
+  box-shadow: 0 2px 8px rgba(127, 98, 61, 0.4);
+
+}
